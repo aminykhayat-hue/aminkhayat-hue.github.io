@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amin El Khyat — Qualité Agroalimentaire</title>
+  <style>
+    :root {
+      --bg: #f4f9ff;
+      --card: #ffffff;
+      --primary: #0b5ed7;
+      --text: #102a43;
+      --muted: #486581;
+      --border: #d9e2ec;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    header {
+      background: linear-gradient(135deg, #0b5ed7, #2b8cbe);
+      color: #fff;
+      padding: 2.2rem;
+      border-radius: 16px;
+      margin-bottom: 1.5rem;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 0.35rem; }
+    header p { opacity: 0.95; }
+    .badge {
+      display: inline-block;
+      margin-top: 0.9rem;
+      background: rgba(255,255,255,0.18);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.2rem;
+    }
+    h2 { font-size: 1.2rem; color: var(--primary); margin-bottom: 0.75rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.85rem;
+    }
+    .item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem;
+      background: #f9fcff;
+    }
+    .item strong { display: block; margin-bottom: 0.25rem; }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    .links a {
+      display: inline-block;
+      margin-right: 0.75rem;
+      margin-top: 0.5rem;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .links a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Amin El Khyat</h1>
+      <p>Technologie et Qualité des Produits Agroalimentaires — FST Béni Mellal</p>
+      <span class="badge">Recherche de stage PFE • Casablanca</span>
+    </header>
+
+    <section>
+      <h2>À propos</h2>
+      <p class="muted">
+        Étudiant en fin de formation à la Faculté des Sciences et Techniques de Béni Mellal (FSTBM),
+        spécialisé dans le contrôle qualité, la microbiologie alimentaire, le génie fermentaire et la
+        biologie moléculaire. À la recherche d'un stage PFE à Casablanca.
+      </p>
+    </section>
+
+    <section>
+      <h2>Compétences clés</h2>
+      <div class="grid">
+        <div class="item">
+          <strong>Qualité &amp; Produits laitiers</strong>
+          <span class="muted">Lait et produits laitiers, contrôle qualité, traçabilité.</span>
+        </div>
+        <div class="item">
+          <strong>Microbiologie</strong>
+          <span class="muted">Tests catalase/oxydase, Enterobacteriaceae, destruction thermique.</span>
+        </div>
+        <div class="item">
+          <strong>Biologie moléculaire</strong>
+          <span class="muted">PCR, RT-PCR, digestion/ligation, transformation E. coli, séquençage Sanger.</span>
+        </div>
+        <div class="item">
+          <strong>Génie fermentaire</strong>
+          <span class="muted">Suivi de fermentation et procédés associés.</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Travaux &amp; Projets académiques</h2>
+      <div class="grid">
+        <div class="item">
+          <strong>Lait et produits laitiers</strong>
+          <span class="muted">Présentation académique sur la filière et la qualité.</span>
+        </div>
+        <div class="item">
+          <strong>Clonage moléculaire</strong>
+          <span class="muted">Support de présentation et synthèse des étapes de clonage.</span>
+        </div>
+        <div class="item">
+          <strong>Rapport de microbiologie</strong>
+          <span class="muted">Identification biochimique et tests enzymatiques (TP).</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p class="muted">Ajoute tes liens directs ci-dessous avant publication :</p>
+      <div class="links">
+        <a href="mailto:aminykhayat@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/aminy-khayat-8b192a448" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/aminkhayat-hue" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
