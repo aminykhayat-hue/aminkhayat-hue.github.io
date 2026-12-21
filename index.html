@@ -25,15 +25,28 @@
     header {
       background: linear-gradient(135deg, #0b5ed7, #2b8cbe);
       color: #fff;
-      padding: 2.2rem;
+      padding: 2rem;
       border-radius: 16px;
       margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
     }
-    header h1 { font-size: 2rem; margin-bottom: 0.35rem; }
+    .avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      border: 3px solid rgba(255, 255, 255, 0.9);
+      flex-shrink: 0;
+    }
+    header h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
     header p { opacity: 0.95; }
     .badge {
       display: inline-block;
-      margin-top: 0.9rem;
+      margin-top: 0.75rem;
       background: rgba(255,255,255,0.18);
       padding: 0.3rem 0.75rem;
       border-radius: 999px;
@@ -74,9 +87,16 @@
 <body>
   <div class="container">
     <header>
-      <h1>Amin El Khyat</h1>
-      <p>Technologie et Qualité des Produits Agroalimentaires — FST Béni Mellal</p>
-      <span class="badge">Recherche de stage PFE • Casablanca</span>
+      <img
+        class="avatar"
+        src="./PHOTO%20PROFIL.jpeg"
+        alt="Photo de profil d'Amin El Khyat"
+      />
+      <div>
+        <h1>Amin El Khyat</h1>
+        <p>Technologie et Qualité des Produits Agroalimentaires — FST Béni Mellal</p>
+        <span class="badge">Recherche de stage PFE • Casablanca</span>
+      </div>
     </header>
 
     <section>
@@ -132,8 +152,8 @@
       <h2>Contact</h2>
       <p class="muted">Ajoute tes liens directs ci-dessous avant publication :</p>
       <div class="links">
-        <a href="mailto:aminykhayat@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/aminy-khayat-8b192a448" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:ton.email@exemple.com">Email</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/aminkhayat-hue" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>
