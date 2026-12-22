@@ -1,0 +1,53 @@
+```html
+<section>
+  <h2>Compétences techniques</h2>
+  <div class="grid">
+    <div class="item">
+      <strong>Contrôle qualité</strong>
+      <span class="muted">Contrôle de la qualité des produits alimentaires, traçabilité et sécurité sanitaire.</span>
+    </div>
+
+    <div class="item">
+      <strong>Hygiène et sécurité alimentaire</strong>
+      <span class="muted">HACCP, respect des normes d'hygiène et des consignes de sécurité.</span>
+    </div>
+
+    <div class="item">
+      <strong>Microbiologie alimentaire</strong>
+      <span class="muted">Connaissances en microbiologie alimentaire et contrôle microbiologique.</span>
+    </div>
+
+    <div class="item">
+      <strong>Analyses physico-chimiques</strong>
+      <span class="muted">Contrôle des matières premières et des produits finis.</span>
+    </div>
+
+    <div class="item">
+      <strong>Technologie alimentaire</strong>
+      <span class="muted">Technologie de transformation des produits alimentaires.</span>
+    </div>
+
+    <div class="item">
+      <strong>Production industrielle</strong>
+      <span class="muted">Application des consignes de travail et respect des procédures de production.</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Expérience professionnelle</h2>
+  <div class="grid">
+    <div class="item">
+      <strong>Opérateur de Production</strong>
+      <span class="muted">Fortune Maroc | Bouskoura</span>
+      <p class="muted">Mars 2025 – Juin 2025</p>
+      <ul class="muted">
+        <li>Participation aux opérations de production.</li>
+        <li>Contrôle de la qualité des produits.</li>
+        <li>Participation aux opérations d'emballage.</li>
+        <li>Respect des consignes de sécurité.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+```
