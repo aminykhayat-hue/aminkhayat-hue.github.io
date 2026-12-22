@@ -1,53 +1,287 @@
-```html
-<section>
-  <h2>Compétences techniques</h2>
-  <div class="grid">
-    <div class="item">
-      <strong>Contrôle qualité</strong>
-      <span class="muted">Contrôle de la qualité des produits alimentaires, traçabilité et sécurité sanitaire.</span>
-    </div>
 
-    <div class="item">
-      <strong>Hygiène et sécurité alimentaire</strong>
-      <span class="muted">HACCP, respect des normes d'hygiène et des consignes de sécurité.</span>
-    </div>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amin El Khyat — Qualité Agroalimentaire</title>
 
-    <div class="item">
-      <strong>Microbiologie alimentaire</strong>
-      <span class="muted">Connaissances en microbiologie alimentaire et contrôle microbiologique.</span>
-    </div>
+  <style>
+    :root {
+      --bg: #f4f9ff;
+      --card: #ffffff;
+      --primary: #0b5ed7;
+      --text: #102a43;
+      --muted: #486581;
+      --border: #d9e2ec;
+    }
 
-    <div class="item">
-      <strong>Analyses physico-chimiques</strong>
-      <span class="muted">Contrôle des matières premières et des produits finis.</span>
-    </div>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    <div class="item">
-      <strong>Technologie alimentaire</strong>
-      <span class="muted">Technologie de transformation des produits alimentaires.</span>
-    </div>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
 
-    <div class="item">
-      <strong>Production industrielle</strong>
-      <span class="muted">Application des consignes de travail et respect des procédures de production.</span>
-    </div>
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b5ed7, #2b8cbe);
+      color: #fff;
+      padding: 2rem;
+      border-radius: 16px;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      border: 3px solid rgba(255, 255, 255, 0.9);
+      flex-shrink: 0;
+    }
+
+    header h1 {
+      font-size: 1.9rem;
+      margin-bottom: 0.25rem;
+    }
+
+    header p {
+      opacity: 0.95;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 0.75rem;
+      background: rgba(255,255,255,0.18);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.2rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem;
+      background: #f9fcff;
+    }
+
+    .item strong {
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .item ul {
+      padding-left: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    .links a {
+      display: inline-block;
+      margin-right: 0.75rem;
+      margin-top: 0.5rem;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1rem 0.75rem;
+      }
+
+      header {
+        padding: 1.5rem;
+      }
+
+      header h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <img
+        class="avatar"
+        src="./PHOTO%20PROFIL.jpeg"
+        alt="Photo de profil d'Amin El Khyat"
+      />
+
+      <div>
+        <h1>Amin El Khyat</h1>
+        <p>Technologie et Qualité des Produits Agroalimentaires — FST Béni Mellal</p>
+        <span class="badge">Recherche de stage PFE • Casablanca</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>À propos</h2>
+      <p class="muted">
+        Étudiant en Licence en Technologie et Qualité des Produits
+        Agroalimentaires à la Faculté des Sciences et Techniques de
+        Béni Mellal (FSTBM). Motivé et dynamique, avec des connaissances
+        en technologie alimentaire, microbiologie, contrôle qualité et
+        sécurité sanitaire des aliments. À la recherche d'un stage de
+        fin d'études (PFE) afin de mettre en pratique mes compétences
+        et développer mon expérience professionnelle.
+      </p>
+    </section>
+
+    <section>
+      <h2>Compétences techniques</h2>
+
+      <div class="grid">
+
+        <div class="item">
+          <strong>Contrôle qualité</strong>
+          <span class="muted">
+            Contrôle de la qualité des produits alimentaires,
+            traçabilité et sécurité sanitaire.
+          </span>
+        </div>
+
+        <div class="item">
+          <strong>Hygiène et sécurité alimentaire</strong>
+          <span class="muted">
+            HACCP, respect des normes d'hygiène et des consignes
+            de sécurité.
+          </span>
+        </div>
+
+        <div class="item">
+          <strong>Microbiologie alimentaire</strong>
+          <span class="muted">
+            Connaissances en microbiologie alimentaire et contrôle
+            microbiologique.
+          </span>
+        </div>
+
+        <div class="item">
+          <strong>Analyses physico-chimiques</strong>
+          <span class="muted">
+            Contrôle des matières premières et des produits finis.
+          </span>
+        </div>
+
+        <div class="item">
+          <strong>Technologie alimentaire</strong>
+          <span class="muted">
+            Technologie de transformation des produits alimentaires.
+          </span>
+        </div>
+
+        <div class="item">
+          <strong>Production industrielle</strong>
+          <span class="muted">
+            Application des consignes de travail et respect des
+            procédures de production.
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+    <section>
+      <h2>Expérience professionnelle</h2>
+
+      <div class="grid">
+        <div class="item">
+
+          <strong>Opérateur de Production</strong>
+
+          <span class="muted">
+            Fortune Maroc | Bouskoura
+          </span>
+
+          <p class="muted">
+            Mars 2025 – Juin 2025
+          </p>
+
+          <ul class="muted">
+            <li>Participation aux opérations de production.</li>
+            <li>Contrôle de la qualité des produits.</li>
+            <li>Participation aux opérations d'emballage.</li>
+            <li>Respect des consignes de sécurité.</li>
+          </ul>
+
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+
+      <div class="links">
+        <a href="mailto:aminykhayat@gmail.com">Email</a>
+
+        <a
+          href="https://www.linkedin.com/in/aminy-khayat-8b192a448"
+          target="_blank"
+          rel="noopener"
+        >
+          LinkedIn
+        </a>
+
+        <a
+          href="https://github.com/aminkhayat-hue"
+          target="_blank"
+          rel="noopener"
+        >
+          GitHub
+        </a>
+      </div>
+    </section>
+
   </div>
-</section>
+</body>
+</html>
 
-<section>
-  <h2>Expérience professionnelle</h2>
-  <div class="grid">
-    <div class="item">
-      <strong>Opérateur de Production</strong>
-      <span class="muted">Fortune Maroc | Bouskoura</span>
-      <p class="muted">Mars 2025 – Juin 2025</p>
-      <ul class="muted">
-        <li>Participation aux opérations de production.</li>
-        <li>Contrôle de la qualité des produits.</li>
-        <li>Participation aux opérations d'emballage.</li>
-        <li>Respect des consignes de sécurité.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-```
